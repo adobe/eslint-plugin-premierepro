@@ -1,5 +1,11 @@
 # Changelog
 
+## 27.1.0-beta.28 (2026-12-16)
+
+### Miscellaneous Chores
+
+* chore: release 27.1.0-beta.25 (#42) ([4846835](https://github.com/adobe/eslint-plugin-premierepro/commit/4846835b8e4f95933b9eea41b5fa039a0110af23))
+
 ## 27.1.0-beta.25 (2026-12-16)
 
 No notable changes.
