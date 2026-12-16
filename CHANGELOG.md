@@ -1,5 +1,9 @@
 # Changelog
 
+## 27.1.0-beta.24 (2026-12-16)
+
+No notable changes.
+
 ## 27.1.0-beta.23 (2026-11-12)
 
 No notable changes.
